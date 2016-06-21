@@ -26,10 +26,10 @@
 | Feature | Status |
 |:----|:----|
 | Ability to restart KaMU at any point | - |
+| Ability to measure using different sensors (profiling) | - |
 
 ### Other features, tbd
 
-* Ability to measure using different sensors
 * Updating on the fly
 * Tracking KaMU condition
  * Eg. battery level
