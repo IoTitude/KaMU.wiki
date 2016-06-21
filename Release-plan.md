@@ -28,8 +28,18 @@
 | Ability to restart KaMU at any point | - |
 | Ability to measure using different sensors (profiling) | - |
 
+### Release Plan for 0.5
+
+| Feature | Status |
+|:----|:----|
+| Tracking battery level | - |
+
+### Release Plan for 0.6
+
+| Feature | Status |
+|:----|:----|
+| Updating on the fly | - |
+
 ### Other features, tbd
 
-* Updating on the fly
-* Tracking KaMU condition
- * Eg. battery level
+* Tracking KaMU condition, sensors etc.
