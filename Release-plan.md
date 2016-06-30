@@ -25,7 +25,7 @@
 
 | Feature | Status |
 |:----|:----|
-| Ability to restart KaMU at any point | - |
+| Ability to restart KaMU at any point | Done |
 | Ability to measure using different sensors (profiling) | Done |
 
 ### Release Plan for 0.5
