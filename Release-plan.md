@@ -32,8 +32,8 @@
 
 | Feature | Status |
 |:----|:----|
-| Tracking battery level | - |
-| KaMU ready for Docker | - |
+| Tracking battery level | Rejected |
+| KaMU ready for Docker | Done |
 
 ### Release Plan for 0.6
 
