@@ -1,1 +1,1 @@
-![SwimLane](http://imgur.com/NgG0UkE)
+![SwimLane](http://imgur.com/NgG0UkE.png)
