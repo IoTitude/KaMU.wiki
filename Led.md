@@ -15,13 +15,13 @@ To use this class succesfully you will need:
 Here are some pictures explaining how to correctly connect the led to gpio pin:
 
 Pins we used highlighted red
-[Imgur](http://i.imgur.com/Bw3skFV.png)
+![Imgur](http://i.imgur.com/Bw3skFV.png)
 
 Circuit explained
-[Imgur](http://i.imgur.com/bHWJI71.jpg)
+![Imgur](http://i.imgur.com/bHWJI71.jpg)
 
 Picture of everything working correctly
-[Imgur](http://i.imgur.com/4xKzUsZ.jpg)
+![Imgur](http://i.imgur.com/4xKzUsZ.jpg)
 
 ## Usage
 Using this class is fairly straightforward. If you only want the led to be on or off at a time you can just call functions ledon() and ledoff()
